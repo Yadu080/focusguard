@@ -25,10 +25,10 @@
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/setup.png" width="200" alt="Setup: two permissions">
-  <img src="docs/screenshots/limit.png" width="200" alt="Choosing a daily limit">
-  <img src="docs/screenshots/block.png" width="200" alt="Time's up">
-  <img src="docs/screenshots/focus.png" width="200" alt="Focus timer">
+  <img src="docs/screenshots/setup.png" width="23%" alt="Setup: two permissions">
+  <img src="docs/screenshots/limit.png" width="23%" alt="Choosing a daily limit">
+  <img src="docs/screenshots/block.png" width="23%" alt="Time's up">
+  <img src="docs/screenshots/focus.png" width="23%" alt="Focus timer">
 </p>
 
 ## Why FocusGuard
