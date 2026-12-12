@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusGuard</string>
+    <string name="guard_description">Notices which app or page comes to the front, so FocusGuard can close apps when their time is used up, during a schedule or a focus round, and, with uninstall protection on, the Settings pages that would switch it off. It cannot read what is on your screen.</string>
+
+    <string name="blocked_overline">TIME\'S UP</string>
+    <string name="blocked_message">Today\'s limit is used up.\nAvailable again at %1$s.</string>
+    <string name="done">Done</string>
+
+    <string name="protection_on">Protected</string>
+    <string name="protection_off">Not protected</string>
+    <string name="used_today">used today</string>
+    <string name="of_limit">of %1$s</string>
+    <string name="stat_left">Time left</string>
+    <string name="stat_limits">Active limits</string>
+    <string name="stat_resets">Resets at</string>
+    <string name="section_limits">Daily limits</string>
+    <string name="empty_title">No limits yet</string>
+    <string name="empty_body">Pick the apps that eat your time and give each one a daily budget.</string>
+    <string name="add_apps">Add apps</string>
+    <string name="used_of">%1$s of %2$s</string>
+    <string name="left">%1$s left</string>
+    <string name="used_up">Used up for today</string>
+    <string name="paused">Paused</string>
+    <string name="not_installed">Not installed</string>
+    <string name="switch_description">Limit for %1$s</string>
+
+    <string name="setup_title">Finish setup</string>
+    <string name="setup_body">Two permissions, then you\'re done. Everything stays on this phone; FocusGuard has no internet access.</string>
+    <string name="setup_usage_title">Usage access</string>
+    <string name="setup_usage_body">Counts how long you use each app today.</string>
+    <string name="setup_service_title">Accessibility</string>
+    <string name="setup_service_body">Notices when a limited app opens and shows the block screen. It cannot read your screen.</string>
+    <string name="setup_allow">Allow</string>
+    <string name="setup_done">Done</string>
+    <string name="setup_restricted">Switch greyed out? Open App info, tap ⋮, then Allow restricted settings.</string>
+    <string name="open_app_info">Open App info</string>
+
+    <string name="picker_title">Add apps</string>
+    <string name="picker_search">Search apps</string>
+    <string name="picker_limited">Limited</string>
+    <string name="picker_none">No apps match</string>
+    <string name="back">Back</string>
+    <plurals name="set_limit_for">
+        <item quantity="one">Set limit for %1$d app</item>
+        <item quantity="other">Set limit for %1$d apps</item>
+    </plurals>
+    <plurals name="apps_selected">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+
+    <string name="editor_caption">Daily limit</string>
+    <string name="editor_less">Less time</string>
+    <string name="editor_more">More time</string>
+    <string name="editor_save">Save limit</string>
+    <string name="editor_remove">Remove limit</string>
+    <string name="removed">Removed limit for %1$s</string>
+    <string name="undo">Undo</string>
+
+    <string name="focus_overline">FOCUS TIME</string>
+    <string name="focus_message">You\'re in a focus round.\nBack at %1$s.</string>
+    <string name="pause_overline">TAKE A BREATH</string>
+    <string name="breathe_in">Breathe in…</string>
+    <string name="breathe_out">Breathe out…</string>
+    <string name="pause_message">Do you want to open %1$s right now?</string>
+    <string name="pause_leave">Not now</string>
+    <string name="pause_wait">Open in %1$d</string>
+    <string name="pause_open">Open %1$s</string>
+    <string name="warning">%1$s left on %2$s</string>
+    <string-array name="block_lines">
+        <item>The scroll will still be there tomorrow.</item>
+        <item>You kept a promise to yourself.</item>
+        <item>Water, window, short walk. Pick one.</item>
+        <item>Go find something that fills you up.</item>
+        <item>Nib is napping. You could rest your eyes too.</item>
+    </string-array>
+
+    <string name="tab_focus">Focus</string>
+    <string name="tab_limits">Limits</string>
+    <string name="tab_nib">Nib</string>
+
+    <string name="focus_title">Focus</string>
+    <string name="focus_ready">Ready when you are</string>
+    <string name="focus_round">Focusing · round %1$d of %2$d</string>
+    <string name="focus_break">Break time</string>
+    <string name="focus_start">Start focus</string>
+    <string name="stop">Stop</string>
+    <string name="focus_preset">%1$d / %2$d × %3$d</string>
+    <string name="sounds_title">Soothing sounds</string>
+    <string name="sounds_body">Made on your phone as they play. Nothing to download.</string>
+    <string name="sound_off">Off</string>
+    <string name="sound_playing">%1$s is playing</string>
+    <string name="shield_title">Block limited apps while focusing</string>
+    <string name="shield_body">The apps with a daily limit stay closed until your break.</string>
+    <plurals name="streak">
+        <item quantity="one">%1$d day streak</item>
+        <item quantity="other">%1$d day streak</item>
+    </plurals>
+    <string-array name="focus_lines">
+        <item>One thing at a time.</item>
+        <item>Start small. Finishing counts.</item>
+        <item>Your future self says thanks.</item>
+        <item>The phone can wait.</item>
+        <item>Quiet work grows deep roots.</item>
+        <item>A short round beats a perfect plan.</item>
+        <item>Breathe, then begin.</item>
+    </string-array>
+
+    <string name="nib_title">Nib</string>
+    <string name="nib_description">Nib, your focus buddy</string>
+    <string name="nib_intro">Nib\'s sprout grows with every focus round you finish.</string>
+    <string name="nib_progress">%1$d of %2$d focus minutes to %3$s</string>
+    <string name="nib_full">Fully grown. %1$d focus minutes together.</string>
+    <string-array name="nib_stages">
+        <item>Seed</item>
+        <item>Sprout</item>
+        <item>Leafling</item>
+        <item>Budding</item>
+        <item>In bloom</item>
+    </string-array>
+    <string name="stat_streak">Day streak</string>
+    <string name="stat_today">Today</string>
+    <string name="stat_total">All time</string>
+    <string name="week_title">Last 7 days</string>
+    <string name="week_day">%1$s: %2$d focus minutes</string>
+    <string name="nudges_title">Focus and nudges</string>
+    <string name="warnings_title">Time warnings</string>
+    <string name="warnings_body">A heads-up 5 minutes and 1 minute before a limit runs out.</string>
+    <string name="breath_title">Breathing pause</string>
+    <string name="breath_body">A six-second breath before a limited app opens.</string>
+
+    <string name="notify_allow_text">Turn on notifications to hear when a round ends.</string>
+    <string name="channel_timer">Focus countdown</string>
+    <string name="channel_alert">Round and break alerts</string>
+    <string name="channel_sound">Soothing sounds</string>
+    <string name="notify_focus">Focusing · round %1$d of %2$d</string>
+    <string name="notify_break">Break</string>
+    <string name="alert_break_title">Break time</string>
+    <string name="alert_break_body">Stand up, stretch, look far away.</string>
+    <string name="alert_focus_title">Back to focus</string>
+    <string name="alert_focus_body">Next round has started.</string>
+    <string name="alert_done_title">All rounds done</string>
+    <string name="alert_done_body">Nice work. Your sprout grew.</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="permissions_title">Permissions</string>
+    <string name="permission_required">Needed for blocking</string>
+    <string name="permission_optional">Optional</string>
+    <string name="permission_allowed">Allowed</string>
+    <string name="permission_notifications">Notifications</string>
+    <string name="permission_notifications_body">The focus countdown and the chime when a round ends.</string>
+    <string name="permission_alarms">Exact alarms</string>
+    <string name="permission_alarms_body">Ends a focus round on time. Usually given when the app is installed.</string>
+    <string name="permission_playback">Background sound</string>
+    <string name="permission_playback_body">Keeps a soothing sound playing after you leave the app. Given at install.</string>
+    <string name="permission_no_internet">No internet permission: nothing is ever uploaded.</string>
+    <string name="appearance_title">Appearance</string>
+    <string name="mode_title">Theme</string>
+    <string name="style_title">Colours</string>
+    <string name="about_title">About</string>
+    <string name="about_version">FocusGuard %1$s</string>
+    <string name="about_tagline">Guard your time. Grow your focus.</string>
+    <string name="about_how_title">How it works</string>
+    <string name="about_how_body">Give an app a daily budget; when it runs out, FocusGuard covers it until midnight. Schedules close apps at set times, and focus rounds can keep limited apps, or your whole phone, shut.</string>
+    <string name="about_privacy_title">Privacy</string>
+    <string name="about_privacy_body">No internet permission, accounts or tracking. Limits, history and focus rounds stay in this phone\'s private storage and are left out of cloud backup. The one thing that ever leaves is the unlock code you ask to text your contact.</string>
+    <string name="about_limits_title">Good to know</string>
+    <string name="about_limits_body">A self-control aid, not a vault. Turning off accessibility or usage access, or uninstalling, gets around it unless uninstall protection is on; safe mode gets around everything.</string>
+    <string name="about_licence_title">Licence</string>
+    <string name="about_licence_body">Free and open source under the MIT licence.</string>
+
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="notify_paused">Paused with %1$d:%2$02d to go</string>
+
+    <string name="access_overline">USAGE ACCESS IS OFF</string>
+    <string name="access_message">Limited apps stay closed until FocusGuard can count your time again.</string>
+    <string name="access_allow">Allow usage access</string>
+    <string name="lock_overline">DEEP FOCUS</string>
+    <string name="lock_message">Only calls, alarms and emergencies get through.\nPause the round to use your phone.</string>
+    <string name="lock_pause">Hold to pause and unlock</string>
+    <string name="lock_emergency">Emergency call</string>
+    <string name="schedule_message">Closed by your schedule.\nOpens at %1$s.</string>
+    <string name="schedule_message_open">Closed by your schedule.</string>
+
+    <string name="protect_overline">PROTECTED</string>
+    <string name="protect_title">Not while protected</string>
+    <string name="protect_message">Uninstall protection is on. Turn it off in FocusGuard, with the code sent to %1$s.</string>
+    <string name="protect_contact_fallback">your contact</string>
+    <string name="code_overline">CODE ON ITS WAY</string>
+    <string name="code_title">Ask %1$s</string>
+    <string name="code_message">Messages stays closed while your code is valid, so ask %1$s for it.</string>
+    <string name="code_cancel">Cancel the code</string>
+    <string name="admin_label">FocusGuard uninstall protection</string>
+    <string name="admin_explanation">Stops FocusGuard being uninstalled or force stopped. It gets no power over your phone: it cannot lock, erase or watch anything.</string>
+    <string name="admin_disable_warning">This switches uninstall protection off. It is meant to be done inside FocusGuard, with the code from your emergency contact.</string>
+
+    <string name="tab_stats">Stats</string>
+    <string name="section_schedules">Schedules</string>
+    <string name="cancel">Cancel</string>
+    <string name="apply">Apply</string>
+
+    <string name="focus_paused">Paused</string>
+    <string name="hold_to_stop">Hold to stop</string>
+    <string name="news_new">NEW</string>
+    <string name="news_deep_title">Deep focus</string>
+    <string name="news_deep_body">Lock your whole phone for a focus round. Calls, alarms and emergencies still get through; everything else waits until you pause.</string>
+    <string name="news_try">Try it</string>
+    <string name="news_later">Not now</string>
+    <string name="deep_title">Deep focus</string>
+    <string name="deep_body">Locks the whole phone during focus rounds. Only calls, alarms and emergencies get through.</string>
+    <string name="deep_needs_guard">Needs accessibility access to lock the phone.</string>
+
+    <string name="pending_title">Waiting (strict mode)</string>
+    <string name="pending_wait">Ready in %1$d:%2$02d</string>
+    <string name="pending_ready">Ready to apply</string>
+    <string name="pending_lapsed">Lapsed. Make the change again.</string>
+    <string name="pending_raise">Raise %1$s to %2$s</string>
+    <string name="pending_limit_off">Pause the limit on %1$s</string>
+    <string name="pending_limit_remove">Remove the limit on %1$s</string>
+    <string name="pending_schedule_change">Change “%1$s”</string>
+    <string name="pending_schedule_off">Turn off “%1$s”</string>
+    <string name="pending_schedule_remove">Delete “%1$s”</string>
+    <string name="pending_strict_off">Turn off strict mode</string>
+    <string name="strict_title">Strictness</string>
+    <string name="strict_toggle">Strict mode</string>
+    <string name="strict_body">Raising, pausing or removing a limit or schedule waits 10 minutes. So does switching this off.</string>
+    <string name="strict_held">Strict mode: you can apply this in 10 minutes.</string>
+
+    <string name="schedule_new">New schedule</string>
+    <string name="schedule_choose_title">Choose apps</string>
+    <string name="schedule_edit">Edit schedule</string>
+    <string name="schedule_default_name">My schedule</string>
+    <string name="schedule_night_focus">Night focus</string>
+    <string name="schedule_empty_title">No schedules yet</string>
+    <string name="schedule_empty_body">Close apps at set times, such as every night. Night focus keeps everything shut from 9 pm to 7 am except calls and the apps you choose.</string>
+    <string name="schedule_name">Name</string>
+    <string name="schedule_when">When</string>
+    <string name="schedule_starts">Starts</string>
+    <string name="schedule_ends">Ends</string>
+    <string name="schedule_all_day">All day</string>
+    <string name="schedule_overnight">Runs through midnight into the next day.</string>
+    <string name="schedule_apps">Apps</string>
+    <string name="schedule_mode_block">Block chosen</string>
+    <string name="schedule_mode_allow">Allow only chosen</string>
+    <string name="schedule_block_body">The chosen apps stay closed during these times.</string>
+    <string name="schedule_allow_body">Everything else stays closed. Calls, settings, your home screen, keyboard and emergencies always work.</string>
+    <string name="schedule_save">Save schedule</string>
+    <string name="schedule_delete">Delete schedule</string>
+    <string name="schedule_switch">Schedule %1$s</string>
+    <string name="schedule_on_now">On now</string>
+    <plurals name="schedule_blocks">
+        <item quantity="one">Blocks %1$d app</item>
+        <item quantity="other">Blocks %1$d apps</item>
+    </plurals>
+    <plurals name="schedule_allows">
+        <item quantity="one">Allows only %1$d app and calls</item>
+        <item quantity="other">Allows only %1$d apps and calls</item>
+    </plurals>
+    <plurals name="schedule_choose">
+        <item quantity="one">%1$d app chosen · change</item>
+        <item quantity="other">%1$d apps chosen · change</item>
+    </plurals>
+    <plurals name="schedule_use">
+        <item quantity="one">Use %1$d app</item>
+        <item quantity="other">Use %1$d apps</item>
+    </plurals>
+
+    <string name="stats_need_access">Allow usage access to see where your time goes.</string>
+    <string name="stats_screen_time">Screen time today</string>
+    <string name="stats_below">%1$s under your daily average</string>
+    <string name="stats_above">%1$s over your daily average</string>
+    <string name="stats_by_hour">Today by hour</string>
+    <string name="stats_busiest">Busiest hour: %1$s, %2$s</string>
+    <string name="stats_average">Average %1$s</string>
+    <string name="stats_apps_on">%1$s · %2$s</string>
+    <string name="stats_yesterday">Yesterday</string>
+    <string name="stats_nothing">Nothing over a minute yet.</string>
+    <string name="stats_limit">Limit %1$s a day</string>
+    <string name="stats_set_limit">Set a limit</string>
+    <string name="stats_edit_limit">Change the limit</string>
+
+    <string name="garden_title">Your garden</string>
+    <string name="garden_day">%1$s: %2$s focused, %3$d rounds, %4$d given up</string>
+    <string name="garden_empty_day">%1$s: a seed, nothing yet</string>
+    <string name="garden_legend">Every finished round grows the day\'s plant; four make it flower. A day with only a round given up wilts.</string>
+
+    <string name="protect_section">Uninstall protection</string>
+    <string name="protect_explain">Stops FocusGuard being uninstalled or switched off. Turning it off takes a one-time code, texted to someone you choose. Standard SMS charges may apply.</string>
+    <string name="protect_on">On</string>
+    <string name="protect_holder">Code holder</string>
+    <string name="protect_pick">Choose an emergency contact</string>
+    <string name="protect_type">Type a number</string>
+    <string name="protect_change">Change</string>
+    <string name="protect_name">Name</string>
+    <string name="protect_number">Phone number</string>
+    <string name="protect_bad_number">That does not look like a phone number.</string>
+    <string name="protect_no_sim">This device cannot send text messages, so protection is not available.</string>
+    <string name="protect_needs_guard">Turn on accessibility first. Protection relies on it.</string>
+    <string name="protect_send_test">Text %1$s a code to switch on</string>
+    <string name="protect_turn_off">Text %1$s a code to switch off</string>
+    <string name="protect_sending">Sending the code to %1$s…</string>
+    <string name="protect_ask">Ask %1$s for the 6-digit code. Messages stays closed until you use or cancel it.</string>
+    <string name="protect_code">Code from your contact</string>
+    <string name="protect_confirm">Confirm</string>
+    <string name="protect_resend">Send again</string>
+    <string name="protect_resend_in">Send again in %1$ds</string>
+    <string name="protect_wait">Wait a moment before sending another code.</string>
+    <string name="protect_send_failed">The message could not be sent. Check signal and that a SIM is set for texts.</string>
+    <string name="protect_wrong">That code does not match.</string>
+    <string name="protect_expired">That code has expired. Send a new one.</string>
+    <string name="protect_guard_was_off">The blocker was switched off after that code was sent, so it no longer counts. Send a new one.</string>
+    <string name="protect_no_code">Send a code first.</string>
+    <string name="protect_last_step">Code accepted. Last step: let FocusGuard be a device admin, which only blocks removal.</string>
+    <string name="protect_activate">Allow device admin</string>
+    <string name="protect_limits">It is a commitment aid, not a vault: restarting the phone in safe mode switches it off.</string>
+    <string name="protect_sms">FocusGuard code: %1$s. Someone who chose you as their contact wants to change uninstall protection on their phone. Share the code only if you agree.</string>
+
+    <string name="permission_sms">Text messages</string>
+    <string name="permission_sms_body">Only for uninstall protection: texts the code to your chosen contact.</string>
+    <string name="permission_admin">Device admin</string>
+    <string name="permission_admin_body">Stops uninstalling while protection is on. It has no power over your phone.</string>
+    <string name="about_new_title">What\'s new</string>
+    <string name="support_title">Support FocusGuard</string>
+    <string name="support_body">FocusGuard is free, with no ads. If it helps you, you can buy me a coffee.</string>
+    <string name="coffee">Buy me a coffee</string>
+</resources>
